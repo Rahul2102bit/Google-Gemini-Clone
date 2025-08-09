@@ -1,6 +1,6 @@
 import {GoogleGenAI} from '@google/genai';
 
-const API_KEY = "AIzaSyAPTAhttH2SwTQuyS_9tU0ZRXfYFMgJeaA";
+const API_KEY = "Your_API_KEY";
 
 const ai = new GoogleGenAI({apiKey: API_KEY});
 
@@ -15,3 +15,4 @@ async function runGemini(prompt) {
   
 }
 export default runGemini;
+
